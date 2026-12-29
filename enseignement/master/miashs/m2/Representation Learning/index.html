@@ -3,25 +3,312 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Representation Learning : post-entraînement, PEFT, RAG, agents, évaluation et raisonnement.">
+  <meta name="description" content="Supports de cours de Representation Learning en Master 2 MIASHS à Lyon 2.">
   <title>Representation Learning · Stéphane Chrétien</title>
-  <link rel="stylesheet" href="../../../../../assets/site.css">
+
+  <style>
+    :root {
+      --ink: #172f3b;
+      --muted: #62727b;
+      --accent: #23776b;
+      --paper: #f5f7f7;
+      --line: #dce5e5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #459e90;
+      outline-offset: 4px;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: auto;
+      padding: 0 32px;
+    }
+
+    /* Navigation principale */
+
+    .topbar {
+      background: white;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 750;
+      letter-spacing: -.035em;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: .9rem;
+    }
+
+    .nav a:hover,
+    .breadcrumb a:hover,
+    .back:hover {
+      color: var(--accent);
+    }
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    .breadcrumb [aria-current] {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Bandeau du cours */
+
+    .hero {
+      padding: clamp(32px, 6vw, 72px);
+      border-radius: 20px;
+      background:
+        radial-gradient(
+          ellipse at 100% 0%,
+          #326b68 0%,
+          transparent 58%
+        ),
+        linear-gradient(120deg, #162e3a, #224752);
+      color: white;
+      box-shadow: 0 12px 30px #172f3b12;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #b6e3d8;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(2.2rem, 5.5vw, 4.2rem);
+      letter-spacing: -.04em;
+      line-height: 1.08;
+      margin: 0 0 18px;
+    }
+
+    .hero .lead {
+      max-width: 690px;
+      color: #e0ecec;
+      font-size: 1.06rem;
+      margin: 0;
+    }
+
+    /* Supports pédagogiques */
+
+    .resources {
+      padding: 44px 0 20px;
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      margin: 0 0 20px;
+      letter-spacing: -.035em;
+    }
+
+    .module {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .module h3 {
+      font-size: 1.03rem;
+      line-height: 1.4;
+      margin: 10px 0;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .resource {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 20px;
+      min-height: 84px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 2px 6px #172f3b04;
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+    }
+
+    .resource:hover {
+      transform: translateY(-2px);
+      border-color: #80aea4;
+      box-shadow: 0 8px 20px #172f3b0d;
+    }
+
+    .resource .name {
+      font-weight: 650;
+      line-height: 1.35;
+    }
+
+    .resource .action {
+      white-space: nowrap;
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 700;
+      border-radius: 7px;
+      padding: 6px 9px;
+      background: #eaf5f1;
+    }
+
+    .resource.full {
+      grid-column: 1 / -1;
+    }
+
+    .back {
+      display: inline-block;
+      margin: 10px 0 40px;
+      font-size: .92rem;
+      font-weight: 600;
+    }
+
+    /* Pied de page */
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 24px;
+      padding-bottom: 24px;
+    }
+
+    /* Adaptation aux petits écrans */
+
+    @media (max-width: 760px) {
+      .container {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      .topbar-inner {
+        padding-top: 18px;
+        padding-bottom: 18px;
+        gap: 12px;
+      }
+
+      .nav {
+        gap: 16px;
+      }
+
+      .module {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .module h3 {
+        margin: 0 0 6px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .links {
+        grid-template-columns: 1fr;
+      }
+
+      .resource {
+        min-height: 72px;
+        padding: 16px;
+      }
+
+      .hero {
+        border-radius: 14px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .resource {
+        transition: none;
+      }
+
+      .resource:hover {
+        transform: none;
+      }
+    }
+  </style>
 </head>
 
-<body class="course-page">
+<body>
 
   <header class="topbar">
     <div class="container topbar-inner">
+
       <a class="brand" href="../../../../../index.html">
-        Stéphane Chrétien<span class="dot">.</span>
+        Stéphane Chrétien<span>.</span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" aria-label="Navigation principale">
         <a href="../../../../../index.html#recherche">Recherche</a>
         <a href="../../../../index.html">Enseignements</a>
         <a href="../../../../../index.html#publications">Publications</a>
         <a href="../../../../../index.html#contact">Contact</a>
       </nav>
+
     </div>
   </header>
 
@@ -34,12 +321,13 @@
       <span>›</span>
       <a href="../../index.html">Master MIASHS</a>
       <span>›</span>
-      <a href="../index.html">Master 2 MIASHS</a>
+      <a href="../index.html">Master 2</a>
       <span>›</span>
-      <span>Representation Learning</span>
+      <span aria-current="page">Representation Learning</span>
     </nav>
 
-    <section class="course-hero">
+    <header class="hero">
+
       <p class="eyebrow">
         M2 MIASHS · Université Lumière Lyon 2
       </p>
@@ -47,86 +335,116 @@
       <h1>Representation Learning</h1>
 
       <p class="lead">
-        Adaptation et évaluation des grands modèles de langage :
-        post-entraînement, adaptation efficace, RAG,
-        agents et raisonnement.
+        Adaptation, évaluation et raisonnement des grands
+        modèles de langage, de leur post-entraînement
+        aux systèmes agentiques.
       </p>
-    </section>
 
-    <section id="supports">
-      <h2>Supports de cours</h2>
+    </header>
 
-      <div class="card">
-        <h3>Cours</h3>
+    <section class="resources" aria-labelledby="supports">
 
-        <div class="link-list">
+      <h2 id="supports">Supports de cours</h2>
 
-          <a href="https://drive.google.com/file/d/1S9B04u5LJFZo4UTRGFfKsGM2JsxT-dKW/view?usp=drive_link"
+      <!-- Adaptation des modèles -->
+
+      <section class="module">
+
+        <h3>Adaptation des modèles</h3>
+
+        <div class="links">
+
+          <a class="resource"
+             href="https://drive.google.com/file/d/1S9B04u5LJFZo4UTRGFfKsGM2JsxT-dKW/view?usp=drive_link"
              target="_blank" rel="noopener noreferrer">
-            <span>Le post-entraînement · slides</span>
-            <span aria-hidden="true">↗</span>
+            <span class="name">Le post-entraînement</span>
+            <span class="action">Slides ↗</span>
           </a>
 
-          <a href="https://drive.google.com/file/d/1n24mu2-JUlWNKpaSdGBFd36PudIw6LzO/view?usp=drive_link"
+          <a class="resource"
+             href="https://drive.google.com/file/d/1n24mu2-JUlWNKpaSdGBFd36PudIw6LzO/view?usp=drive_link"
              target="_blank" rel="noopener noreferrer">
-            <span>L’adaptation efficace (PEFT) · slides</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://drive.google.com/file/d/1ixaw_vbpFoYVXC7K2f4nJvzouXEojDFo/view?usp=drive_link"
-             target="_blank" rel="noopener noreferrer">
-            <span>RAG et agents de langage · slides</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://drive.google.com/file/d/1ITJ0nyqroinD4fFGlQl9ieWW_xROxief/view?usp=sharing"
-             target="_blank" rel="noopener noreferrer">
-            <span>L’évaluation · slides</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://drive.google.com/file/d/1WX57_gXyzaU83priouHfgIVQ6uEmbjPI/view?usp=drive_link"
-             target="_blank" rel="noopener noreferrer">
-            <span>Le raisonnement (1/2) · slides</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://drive.google.com/file/d/1C3JWpAW0ui83EC1W99_lHuWQ3UhqimBF/view?usp=drive_link"
-             target="_blank" rel="noopener noreferrer">
-            <span>Le raisonnement (2/2) · slides</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://drive.google.com/file/d/1yz_9HTqMJIXpLGJcpRJIAcpc2PvzGSrh/view?usp=drive_link"
-             target="_blank" rel="noopener noreferrer">
-            <span>L’impact de l’IA sur l’humanité · slides</span>
-            <span aria-hidden="true">↗</span>
+            <span class="name">L’adaptation efficace (PEFT)</span>
+            <span class="action">Slides ↗</span>
           </a>
 
         </div>
-      </div>
+
+      </section>
+
+      <!-- Systèmes et évaluation -->
+
+      <section class="module">
+
+        <h3>Systèmes et évaluation</h3>
+
+        <div class="links">
+
+          <a class="resource"
+             href="https://drive.google.com/file/d/1ixaw_vbpFoYVXC7K2f4nJvzouXEojDFo/view?usp=drive_link"
+             target="_blank" rel="noopener noreferrer">
+            <span class="name">RAG et agents de langage</span>
+            <span class="action">Slides ↗</span>
+          </a>
+
+          <a class="resource"
+             href="https://drive.google.com/file/d/1ITJ0nyqroinD4fFGlQl9ieWW_xROxief/view?usp=sharing"
+             target="_blank" rel="noopener noreferrer">
+            <span class="name">L’évaluation</span>
+            <span class="action">Slides ↗</span>
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- Raisonnement et société -->
+
+      <section class="module">
+
+        <h3>Raisonnement et société</h3>
+
+        <div class="links">
+
+          <a class="resource"
+             href="https://drive.google.com/file/d/1WX57_gXyzaU83priouHfgIVQ6uEmbjPI/view?usp=drive_link"
+             target="_blank" rel="noopener noreferrer">
+            <span class="name">Le raisonnement (1/2)</span>
+            <span class="action">Slides ↗</span>
+          </a>
+
+          <a class="resource"
+             href="https://drive.google.com/file/d/1C3JWpAW0ui83EC1W99_lHuWQ3UhqimBF/view?usp=drive_link"
+             target="_blank" rel="noopener noreferrer">
+            <span class="name">Le raisonnement (2/2)</span>
+            <span class="action">Slides ↗</span>
+          </a>
+
+          <a class="resource full"
+             href="https://drive.google.com/file/d/1yz_9HTqMJIXpLGJcpRJIAcpc2PvzGSrh/view?usp=drive_link"
+             target="_blank" rel="noopener noreferrer">
+            <span class="name">L’impact de l’IA sur l’humanité</span>
+            <span class="action">Slides ↗</span>
+          </a>
+
+        </div>
+
+      </section>
+
     </section>
 
-    <section class="course-navigation">
-      <h2>Navigation</h2>
-
-      <div class="link-list">
-        <a href="../../../../index.html">
-          ← Tous les enseignements
-        </a>
-
-        <a href="../index.html">
-          ↑ Revenir au Master 2 MIASHS
-        </a>
-      </div>
-    </section>
+    <a class="back" href="../index.html">
+      ← Revenir au Master 2 MIASHS
+    </a>
 
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 Stéphane Chrétien · Université Lumière Lyon 2</p>
-      <p>Pages de cours hébergées sur GitHub Pages</p>
+  <footer>
+    <div class="container footer-inner">
+      <span>
+        © 2026 Stéphane Chrétien · Université Lumière Lyon 2
+      </span>
+      <span>GitHub Pages</span>
     </div>
   </footer>
 
