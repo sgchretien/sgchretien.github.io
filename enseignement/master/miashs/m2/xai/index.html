@@ -1,11 +1,189 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Interprétabilité et explicabilité des modèles : Shapley/SHAP, LIME, Grad-CAM, méthodes contrefactuelles, explication des réseaux de neurones."><title>XAI — Explainable AI · Stéphane Chrétien</title><link rel="stylesheet" href="../../../../../assets/site.css"></head><body class="course-page">
-<header class="topbar"><div class="container topbar-inner"><a class="brand" href="../../../../../index.html">Stéphane Chrétien<span class="dot">.</span></a><nav class="nav"><a href="../../../../../index.html#recherche">Recherche</a><a href="../../../../index.html">Enseignements</a><a href="../../../../../index.html#publications">Publications</a><a href="../../../../../index.html#contact">Contact</a></nav></div></header>
-<main><section class="course-hero"><div class="container"><div class="breadcrumbs"><a href="../../../../../index.html">Accueil</a>  <span aria-hidden="true">›</span> <a href="../../../../index.html">Enseignements</a> <span aria-hidden="true">›</span> <a href="../../index.html">Master MIASHS</a> <span aria-hidden="true">›</span> <a href="../index.html">Master 2 MIASHS — programme</a> <span aria-hidden="true">›</span> <span>XAI — Explainable AI</span></div><div class="eyebrow">M2 · Université Lumière Lyon 2</div><h1>XAI — Explainable AI</h1><p class="subtitle">Interprétabilité et explicabilité des modèles : Shapley/SHAP, LIME, Grad-CAM, méthodes contrefactuelles, explication des réseaux de neurones.</p></div></section>
-<div class="container course-layout"><article class="course-main"><p>Comprendre et évaluer les explications produites pour les modèles d’apprentissage automatique.</p>
-<h2>Axes du cours</h2>
-<ul><li>Méthodes intrinsèquement interprétables : règles, scores, prototypes.</li><li>Explications post hoc : LIME et valeurs de Shapley (SHAP).</li><li>Interprétabilité de modèles neuronaux : saillance, Grad-CAM et attribution de concepts.</li><li>Exemples contrefactuels, méthodes de perturbation et évaluation des explications.</li></ul>
-<h2>Projets proposés dans l’archive</h2>
-<ul><li>SHAP, explications contrefactuelles, Grad-CAM, analyse de BERT et Layer-wise Relevance Propagation.</li><li>Reproduire une méthode sur des données différentes, analyser ce qui est effectivement expliqué et rédiger un rapport.</li></ul>
-<h2>Note d’archive</h2>
-<ul><li>L’ancienne page contient des consignes et dates de contrôle propres à une année passée ; elles ne doivent pas être interprétées comme le calendrier actuel.</li></ul><h2 id="ressources">Supports de cours</h2><p>Ces liens ouvrent les documents ou notebooks à leur emplacement d’origine. Ils peuvent nécessiter une autorisation d’accès.</p><div class="course-supports"><div class="support-group"><h3>Cours</h3><a href="https://drive.google.com/file/d/1GPmhAOJnXaiMwogoyzPHcTQ8Ooz1SIJ4/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Shapley values · slides</span><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/1hjZqPX-EYlP9J34z9xabRYrT3fg8TuKP/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>LIME · slides</span><span aria-hidden="true">↗</span></a></div><div class="support-group"><h3>TD / TP</h3><a href="https://drive.google.com/file/d/1Kcji1WF9uirMwTzyIKWDBvp--DLf8inQ/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>XAI · TD 1</span><span aria-hidden="true">↗</span></a></div><div class="support-group"><h3>Notebook</h3><a href="https://colab.research.google.com/drive/1_3I1eIbo9tSkWRXeRTbfAYwUAwFR9bYU?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Introduction XAI · notebook</span><span aria-hidden="true">↗</span></a></div><div class="support-group"><h3>Projet</h3><a href="https://colab.research.google.com/drive/1rTvXrrIHfMS3MoL-ssiSAPMRORLAkXOW?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Projet 1 · Shapley</span><span aria-hidden="true">↗</span></a><a href="https://colab.research.google.com/drive/1JojqoTO26iJVM9UTp4H3Be1_f-eDObMH?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Projet 2 · Counterfactuals</span><span aria-hidden="true">↗</span></a></div><div class="support-group"><h3>Référence</h3><a href="https://shap.readthedocs.io/" target="_blank" rel="noopener noreferrer"><span>Documentation SHAP</span><span aria-hidden="true">↗</span></a></div></div><div class="content-status"><strong>Migration en cours.</strong> Les pages sont désormais rangées par parcours et par cours. Les résumés et ressources ont été restructurés, mais certains textes et certains liens du site Google original restent à transférer ; cette page ne constitue pas encore une reproduction exhaustive.</div></article><aside class="course-aside"><div class="aside-card"><h3>Navigation</h3><a href="../../../../index.html">← Tous les enseignements</a><a href="../index.html">↑ Revenir à la rubrique parente</a><a href="#ressources">Consulter les supports ↓</a><div class="toc"><h3>Dans la même rubrique</h3><a href="../apprentissage-robuste/index.html">Méthodes robustes de machine learning</a><a href="../fairness/index.html">Fairness et données déséquilibrées</a><a href="../optimisation/index.html">Optimisation</a><a href="../online-learning/index.html">Online Learning</a><a href="../reinforcement-learning/index.html">Reinforcement Learning</a><a href="../traitement-du-signal/index.html">Signal Processing : Fourier et ondelettes</a><a href="../domain-adaptation/index.html">Projet tutoré : Domain Adaptation</a><a href="../enquetes/index.html">Enquêtes</a><a href="../physics-informed-neural-networks/index.html">Physics Informed Neural Networks</a></div></div></aside></div></main>
-<footer class="footer"><div class="container"><div class="bottom"><span>© 2026 Stéphane Chrétien · Université Lumière Lyon 2</span><span>Pages de cours hébergées sur GitHub Pages</span></div></div></footer></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cours d'intelligence artificielle explicable : interprétabilité, SHAP, LIME, Grad-CAM, TCAV, explications contrefactuelles, travaux dirigés et projets.">
+  <title>Intelligence artificielle explicable (XAI) · Stéphane Chrétien</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #19313b; --muted: #546875; --accent: #136c69;
+      --line: #dce5e5; --paper: #fff; --bg: #f5f8f7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #d5a14a; outline-offset: 4px; }
+    .wrap { max-width: 1080px; margin: auto; padding: 0 28px; }
+    .topbar { background: white; border-bottom: 1px solid var(--line); }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-block: 18px; }
+    .brand { font-weight: 750; color: var(--ink); letter-spacing: -.025em; }
+    .topbar a:last-child { font-size: .9rem; }
+    .hero { background: #e6f0ed; border-bottom: 1px solid #d1e2dd; padding: 54px 0 44px; }
+    .eyebrow { font-size: .82rem; font-weight: 700; color: var(--accent); letter-spacing: .07em; text-transform: uppercase; margin: 0 0 12px; }
+    h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height: 1.08; letter-spacing: -.045em; max-width: 800px; margin: 0 0 15px; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; margin: 0; }
+    .layout { display: grid; grid-template-columns: 220px minmax(0,1fr); align-items: start; gap: 34px; padding-block: 35px 64px; }
+    .toc { position: sticky; top: 24px; }
+    .toc p { margin: 0 0 10px; font-size: .8rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; color: var(--muted); }
+    .toc a { display: block; padding: 6px 0; font-size: .94rem; font-weight: 550; }
+    main { min-width: 0; }
+    section { margin: 0 0 32px; padding: 27px 30px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 3px 12px #163c3410; }
+    section.current { border-top: 4px solid var(--accent); }
+    h2 { font-size: 1.65rem; line-height: 1.23; letter-spacing: -.025em; margin: 0 0 17px; }
+    h3 { font-size: 1.13rem; margin: 23px 0 8px; line-height: 1.4; color: var(--accent); }
+    section p { margin: 0 0 14px; }
+    .resources { list-style: none; padding: 0; margin: 0; }
+    .resources > li { padding: 15px 0; border-top: 1px solid var(--line); }
+    .resources > li:first-child { border-top: 0; }
+    .resources > li:last-child { padding-bottom: 4px; }
+    .resource-title { font-weight: 650; line-height: 1.4; }
+    .links { display: flex; flex-wrap: wrap; gap: 7px 8px; margin-top: 8px; }
+    .links a { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #cfe0da; border-radius: 6px; background: #f8fbfa; padding: 5px 10px; font-size: .88rem; font-weight: 550; line-height: 1.45; }
+    .links a:hover { background: #e7f3ed; border-color: #9dc9bc; text-decoration: none; }
+    .links span { font-size: .8rem; opacity: .7; }
+    .note { color: var(--muted); font-size: .93rem; margin: 6px 0 0; }
+    .instructions { background: #edf4f1; border-left: 3px solid var(--accent); padding: 16px 19px; margin-top: 22px; border-radius: 0 7px 7px 0; }
+    .instructions h3 { margin-top: 0; }
+    .instructions ul { padding-left: 20px; margin: 0; }
+    .instructions li + li { margin-top: 8px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; gap: 22px; }
+      .toc { position: static; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+      .toc nav { display: flex; flex-wrap: wrap; gap: 5px 18px; }
+    }
+    @media (max-width: 480px) {
+      .wrap { padding-inline: 17px; }
+      .hero { padding-block: 33px; }
+      section { padding: 21px 17px; }
+      .topbar .wrap { flex-wrap: wrap; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="https://sgchretien.github.io/">Stéphane Chrétien</a>
+      <a href="https://sgchretien.github.io/">Site personnel et enseignements</a>
+    </div>
+  </header>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Université Lumière Lyon 2 · MIASHS</p>
+      <h1>Intelligence artificielle explicable (XAI)</h1>
+      <p class="subtitle">Explainable AI · Interprétabilité des modèles de machine learning</p>
+    </div>
+  </div>
+  <div class="wrap layout">
+    <aside class="toc" aria-label="Sommaire">
+      <p>Sommaire</p>
+      <nav>
+        <a href="#cours">Cours de cette année</a>
+        <a href="#archives">Archives du cours</a>
+        <a href="#td">Travaux dirigés</a>
+        <a href="#ressources">Ressources générales</a>
+        <a href="#intrinseques">Méthodes intrinsèques</a>
+        <a href="#posthoc">Analyse post-hoc</a>
+        <a href="#projets">Projets et consignes</a>
+      </nav>
+    </aside>
+    <main>
+      <section id="cours" class="current">
+        <h2>Cours de cette année</h2>
+        <ul class="resources">
+          <li><div class="resource-title">Cours de référence — Université de Cambridge</div><p class="note">Le cours de cette année suivra le contenu du cours donné à Cambridge.</p><div class="links"><a href="https://www.cl.cam.ac.uk/teaching/2425/L193/" target="_blank" rel="noopener noreferrer">Supports du cours L193<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Valeurs de Shapley et SHAP</div><div class="links"><a href="https://drive.google.com/file/d/1GPmhAOJnXaiMwogoyzPHcTQ8Ooz1SIJ4/view?usp=sharing" target="_blank" rel="noopener noreferrer">Support de cours<span aria-hidden="true">↗</span></a><a href="https://shap.readthedocs.io/en/latest/example_notebooks/overviews/An%20introduction%20to%20explainable%20AI%20with%20Shapley%20values.html" target="_blank" rel="noopener noreferrer">Introduction à SHAP<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">LIME</div><div class="links"><a href="https://drive.google.com/file/d/1hjZqPX-EYlP9J34z9xabRYrT3fg8TuKP/view?usp=sharing" target="_blank" rel="noopener noreferrer">Support de cours<span aria-hidden="true">↗</span></a><a href="https://github.com/marcotcr/lime?tab=readme-ov-file" target="_blank" rel="noopener noreferrer">Code Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Grad-CAM et cartes de saillance</div><div class="links"><a href="https://deeplearningwithpython.io/chapters/chapter10_interpreting-what-convnets-learn/" target="_blank" rel="noopener noreferrer">TP documenté<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">TCAV — Testing with Concept Activation Vectors</div><div class="links"><a href="https://captum.ai/tutorials/TCAV_Image" target="_blank" rel="noopener noreferrer">TP Captum<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Perturbations contrefactuelles</div><div class="links"><a href="https://drive.google.com/file/d/1YHrp2WN51WZ9QR7U7YGPlW_F-KDeSyvk/view?usp=sharing" target="_blank" rel="noopener noreferrer">Article<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="archives">
+        <h2>Archives du cours de l’année précédente</h2>
+        <ul class="resources">
+          <li><div class="resource-title">TP du 9 janvier — Knockoffs</div><div class="links"><a href="https://github.com/qrebjock/fanok" target="_blank" rel="noopener noreferrer">Code FanOK<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Contrôle de l’année précédente</div><div class="links"><a href="https://drive.google.com/file/d/1kw94KVyLVTMF62q9h2kJ70UkwCAuPcbA/view?usp=sharing" target="_blank" rel="noopener noreferrer">Sujet<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+        <h3>Notebooks et jeux de données — Szymon Bobek</h3>
+        <p>Ressources de <a href="https://szymon.bobek.re/" target="_blank" rel="noopener noreferrer">Szymon Bobek (SBK)<span aria-hidden="true">↗</span></a> pour les implémentations Python.</p>
+        <ul class="resources">
+          <li><div class="resource-title">Introduction</div><div class="links"><a href="https://colab.research.google.com/drive/1_3I1eIbo9tSkWRXeRTbfAYwUAwFR9bYU?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Python<span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/16--GLZbUfDhYVjuJVNkFsr7DuDTYOnYV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Données Adult<span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/1JhtlAKWLxEYxIm-IuhnzvwAm88HMCNgV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Données Jigsaw<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Modèles interprétables par construction</div><div class="links"><a href="https://colab.research.google.com/drive/1c2xaFJZwbXo74kPXLO6-0iUX-t-EOQCL?usp=sharing" target="_blank" rel="noopener noreferrer">Partie 1<span aria-hidden="true">↗</span></a><a href="https://colab.research.google.com/drive/1QVPqB4mCSj48euPVQwAXFzUr0RB63Kum?usp=sharing" target="_blank" rel="noopener noreferrer">Partie 2<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Modèles surrogates globaux</div><div class="links"><a href="https://colab.research.google.com/drive/1P662wVhj9n4YCC3XO9i2-6TssA2yr7jV?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">LIME et valeurs de Shapley</div><div class="links"><a href="https://colab.research.google.com/drive/1c2xaFJZwbXo74kPXLO6-0iUX-t-EOQCL?usp=sharing" target="_blank" rel="noopener noreferrer">Lien complémentaire de la page d’origine<span aria-hidden="true">↗</span></a><a href="https://colab.research.google.com/drive/1sVECrdJ2B6ZsLm7nfupJ-vP8ROWg_1k8?usp=sharing" target="_blank" rel="noopener noreferrer">Partie 1<span aria-hidden="true">↗</span></a><a href="https://colab.research.google.com/drive/1cxRIeMHuTC2j-czh8S9ebT04ZltcqBQI?usp=sharing" target="_blank" rel="noopener noreferrer">Partie 2<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Explications contrefactuelles</div><div class="links"><a href="https://colab.research.google.com/drive/1DXxldIQcp1Zpz_FQ14g-v2mRH_wHW188?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Évaluation de l’explicabilité</div><div class="links"><a href="https://colab.research.google.com/drive/1NH-jHLskpIgxvCr-ncP44waAmOgNMm9Q?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Explicabilité des réseaux de neurones</div><div class="links"><a href="https://colab.research.google.com/drive/1g0poWMLpEez_899SjpVbyg3cbiDHOqyn?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Python<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="td">
+        <h2>Travaux dirigés et travaux pratiques</h2>
+        <ul class="resources">
+          <li><div class="resource-title">Première feuille d’exercices</div><div class="links"><a href="https://drive.google.com/file/d/1Kcji1WF9uirMwTzyIKWDBvp--DLf8inQ/view?usp=sharing" target="_blank" rel="noopener noreferrer">TD 1<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Deuxième feuille d’exercices</div><div class="links"><a href="https://drive.google.com/file/d/1zMKbHLRQU16oPGW3rqDZV_MlWJZtDwus/view?usp=sharing" target="_blank" rel="noopener noreferrer">TD 2<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Sélection de variables par Knockoffs</div><div class="links"><a href="https://cran.r-project.org/web/packages/knockoff/index.html" target="_blank" rel="noopener noreferrer">TP — package R knockoff<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Explications contrefactuelles</div><div class="links"><a href="https://github.com/interpretml/DiCE" target="_blank" rel="noopener noreferrer">TP — bibliothèque DiCE<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Troisième feuille d’exercices</div><div class="links"><a href="https://drive.google.com/file/d/1QTRJ4J6LHJT_ZhkVhDidknNWZyFD5oDC/view?usp=sharing" target="_blank" rel="noopener noreferrer">TD 3<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="ressources">
+        <h2>Autres ressources générales</h2>
+        <ul class="resources">
+          <li><div class="resource-title">Cours de Harvard</div><div class="links"><a href="https://docs.google.com/presentation/d/1khY_li29A5aUo_cEVRsvO8pcRn7Xp9Bi/edit?usp=sharing&amp;ouid=116545484858704159219&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Slides<span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=_DYQdP_F-LA" target="_blank" rel="noopener noreferrer">Vidéo 1<span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=9Th86_3Ea7o&amp;t=121s" target="_blank" rel="noopener noreferrer">Vidéo 2<span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=_6n8r523QP8" target="_blank" rel="noopener noreferrer">Vidéo 3<span aria-hidden="true">↗</span></a><a href="https://interpretable-ml-class.github.io/" target="_blank" rel="noopener noreferrer">Site du cours<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Perspective historique sur l’explicabilité</div><div class="links"><a href="https://hal.science/hal-03352469/document" target="_blank" rel="noopener noreferrer">Article HAL<span aria-hidden="true">↗</span></a><a href="https://media.ed.ac.uk/channel/Explainable+Machine+Learning+%28INFD11019%29/214049483" target="_blank" rel="noopener noreferrer">Vidéos — Université d’Édimbourg<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">XAI et Deep Learning</div><div class="links"><a href="https://www.jair.org/index.php/jair/article/view/13200/26763" target="_blank" rel="noopener noreferrer">Survey — JAIR<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">XAI pour la santé, la médecine et la biologie</div><div class="links"><a href="https://www.youtube.com/watch?v=A80R4Jcgx2A" target="_blank" rel="noopener noreferrer">Vidéo (également citée comme survey)<span aria-hidden="true">↗</span></a><a href="https://arxiv.org/pdf/2111.14260.pdf" target="_blank" rel="noopener noreferrer">Survey avec exemples en santé<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">OmniXAI</div><div class="links"><a href="https://github.com/salesforce/omnixai" target="_blank" rel="noopener noreferrer">Bibliothèque Python<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="intrinseques">
+        <h2>Méthodes intrinsèquement explicables</h2>
+        <ul class="resources">
+          <li><div class="resource-title">Interpretable Decision Sets</div><div class="links"><a href="https://cs.stanford.edu/people/jure/pubs/interpretable-kdd16.pdf" target="_blank" rel="noopener noreferrer">Article original<span aria-hidden="true">↗</span></a><a href="https://github.com/jirifilip/pyIDS" target="_blank" rel="noopener noreferrer">Implémentation pyIDS<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">CORELS — Listes de règles interprétables</div><div class="links"><a href="https://arxiv.org/pdf/1704.01701.pdf" target="_blank" rel="noopener noreferrer">Article<span aria-hidden="true">↗</span></a><a href="https://github.com/corels/corels" target="_blank" rel="noopener noreferrer">Code Python<span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/16kAsSBfa5z7CMCU_KiE58cWNWZ5SHZso/view?usp=sharing" target="_blank" rel="noopener noreferrer">Code R<span aria-hidden="true">↗</span></a><a href="https://corels.eecs.harvard.edu/corels/run.html" target="_blank" rel="noopener noreferrer">Site web<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Risk scores — FasterRisk</div><div class="links"><a href="https://arxiv.org/pdf/2210.05846.pdf" target="_blank" rel="noopener noreferrer">Article<span aria-hidden="true">↗</span></a><a href="https://github.com/jiachangliu/FasterRisk/blob/main/R_tutorial/README.md" target="_blank" rel="noopener noreferrer">Tutoriel R<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Knockoff filters et contrôle du FDR</div><p class="note">Sélection des variables explicatives avec contrôle du taux de fausses découvertes (FDR).</p><div class="links"><a href="https://drive.google.com/file/d/1NCb5bcufmv5GArqDWt4LrLxHHPMEmcYN/view?usp=sharing" target="_blank" rel="noopener noreferrer">Support<span aria-hidden="true">↗</span></a><a href="https://github.com/qrebjock/fanok" target="_blank" rel="noopener noreferrer">Code FanOK<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Prototypes interprétables</div><div class="links"><a href="https://christophm.github.io/interpretable-ml-book/proto.html" target="_blank" rel="noopener noreferrer">Présentation<span aria-hidden="true">↗</span></a><a href="https://github.com/BeenKim/MMD-critic" target="_blank" rel="noopener noreferrer">Code MMD-critic<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Prototypes et réseaux de neurones — ProtoPNet</div><div class="links"><a href="https://arxiv.org/pdf/1806.10574.pdf" target="_blank" rel="noopener noreferrer">Article<span aria-hidden="true">↗</span></a><a href="https://github.com/cfchen-duke/ProtoPNet" target="_blank" rel="noopener noreferrer">Code Python<span aria-hidden="true">↗</span></a><a href="https://data.caltech.edu/records/65de6-vp158" target="_blank" rel="noopener noreferrer">Données Caltech<span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/1xGMX7ZfKB9irkmGYhsmL1zJD70t4OYKI/view?usp=sharing" target="_blank" rel="noopener noreferrer">Slides<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="posthoc">
+        <h2>Analyse post-hoc</h2>
+        <ul class="resources">
+          <li><div class="resource-title">LIME</div><div class="links"><a href="https://arxiv.org/abs/2001.03447" target="_blank" rel="noopener noreferrer">Régression<span aria-hidden="true">↗</span></a><a href="http://proceedings.mlr.press/v130/mardaoui21a" target="_blank" rel="noopener noreferrer">Données textuelles<span aria-hidden="true">↗</span></a><a href="https://arxiv.org/pdf/2008.11092.pdf" target="_blank" rel="noopener noreferrer">Données tabulaires<span aria-hidden="true">↗</span></a><a href="https://github.com/marcotcr/lime/tree/ce2db6f20f47c3330beb107bb17fd25840ca4606" target="_blank" rel="noopener noreferrer">Code Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Valeurs de Shapley et SHAP</div><div class="links"><a href="https://christophm.github.io/interpretable-ml-book/shapley.html" target="_blank" rel="noopener noreferrer">Présentation<span aria-hidden="true">↗</span></a><a href="https://towardsdatascience.com/using-shap-values-to-explain-how-your-machine-learning-model-works-732b3f40e137#:~:text=SHAP%20values%20(SHapley%20Additive%20exPlanations,interpretability%20of%20machine%20learning%20models." target="_blank" rel="noopener noreferrer">Exemple de code<span aria-hidden="true">↗</span></a><a href="https://aclanthology.org/2022.coling-1.406.pdf" target="_blank" rel="noopener noreferrer">Données textuelles<span aria-hidden="true">↗</span></a><a href="https://shap.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer">Tutoriel SHAP<span aria-hidden="true">↗</span></a><a href="https://drive.google.com/file/d/1E-Gw04WXybB56_1ZwvyodPvDvI4l1MbL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Slides<span aria-hidden="true">↗</span></a><a href="https://github.com/slundberg/shap" target="_blank" rel="noopener noreferrer">Exemples Python<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Analyse post-hoc des réseaux de neurones</div><div class="links"><a href="https://theaisummer.com/xai/" target="_blank" rel="noopener noreferrer">Présentation<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+      </section>
+      <section id="projets">
+        <h2>Projets pour ce cours</h2>
+        <ul class="resources">
+          <li><div class="resource-title">Projet 1 — Valeurs de Shapley</div><div class="links"><a href="https://colab.research.google.com/drive/1rTvXrrIHfMS3MoL-ssiSAPMRORLAkXOW?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Projet 2 — Explications contrefactuelles pour données tabulaires</div><div class="links"><a href="https://colab.research.google.com/drive/1JojqoTO26iJVM9UTp4H3Be1_f-eDObMH?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Projet 3 — Grad-CAM pour l’analyse d’images</div><div class="links"><a href="https://colab.research.google.com/drive/1EncgCmj2meBTGLAyrsIm6CBhYQsAWTI-?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Projet 4 — Interprétation de BERT</div><div class="links"><a href="https://colab.research.google.com/drive/1jSYf0pAtLKaErWOz7JZ-U6tyrju6EZTq?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Projet 5 — Layerwise Relevance Propagation (LRP) pour l’analyse d’images</div><div class="links"><a href="https://colab.research.google.com/drive/1W7E0NYfiDP26MTVcVu34cd2luZgskTd7?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a><a href="https://lrpserver.hhi.fraunhofer.de/image-classification" target="_blank" rel="noopener noreferrer">Démonstration interactive<span aria-hidden="true">↗</span></a></div></li>
+          <li><div class="resource-title">Projet 6 — LRP pour les réseaux de neurones sur graphes</div><p class="note">Pour aller plus loin, si le cœur vous en dit !</p><div class="links"><a href="https://colab.research.google.com/drive/14noGBrc42wqMXfxCNJBwfQ9NoG19KKfw?usp=sharing" target="_blank" rel="noopener noreferrer">Notebook Colab<span aria-hidden="true">↗</span></a></div></li>
+        </ul>
+        <div class="instructions">
+          <h3>Consignes</h3>
+          <ul>
+            <li>Refaire les six projets ci-dessus sur des données différentes afin de vous approprier les codes et les méthodes.</li>
+            <li>Rédiger un rapport décrivant, pour chaque méthode, ses principes de fonctionnement et les résultats obtenus sur les données testées. La méthode fournit-elle effectivement une interprétation ou une explication de la prédiction réalisée pour la donnée qui vous intéresse ?</li>
+            <li>Le rapport pourra prendre la forme de notebooks associés à chaque méthode.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">Stéphane Chrétien · Université Lumière Lyon 2 · MIASHS</div>
+  </footer>
+</body>
+</html>
